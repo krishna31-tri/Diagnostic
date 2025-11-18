@@ -1,0 +1,91 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+
+@media print {
+  body {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+  .editor,
+  .editor-container,
+  .box,
+  .content-box,
+  .card,
+  .page {
+    border: none !important;
+    box-shadow: none !important;
+    background: white !important;
+  }
+  .toolbar,
+  .actions,
+  .buttons,
+  .print-hide {
+    display: none !important;
+  }
+  .ql-toolbar {
+    display: none !important;
+  }
+  .ql-container {
+    border: none !important;
+    box-shadow: none !important;
+    background: white !important;
+    margin: 0 !important;
+  }
+  .ql-editor {
+    padding: 0 !important;
+    min-height: auto !important;
+    overflow: visible !important;
+  }
+  img {
+    -webkit-print-color-adjust: exact;
+  }
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+/* Image resize styles */
+.ql-editor img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 10px auto;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.ql-editor img:hover {
+  opacity: 0.8;
+}
+
+

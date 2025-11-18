@@ -1,0 +1,113 @@
+/* TiptapEditor.css - basic styles for toolbar, editor and image node */
+
+.tiptap-editor-wrapper {
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  overflow: hidden;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
+    Arial;
+}
+
+.tiptap-toolbar {
+  display: flex;
+  gap: 6px;
+  padding: 8px;
+  align-items: center;
+  background: #fafafa;
+  border-bottom: 1px solid #eee;
+}
+
+.toolbar-btn {
+  border: 1px solid transparent;
+  background: white;
+  padding: 6px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.toolbar-btn:hover {
+  border-color: #d1d5db;
+  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.03);
+}
+
+.toolbar-spacer {
+  flex: 1 1 auto;
+}
+
+/* editor content */
+.tiptap-editor {
+  padding: 12px;
+  min-height: 220px;
+  max-height: 60vh;
+  overflow: auto;
+}
+
+.tiptap-editor-content {
+  outline: none;
+}
+
+/* Image node styles */
+.tiptap-image-wrapper {
+  margin: 12px 0;
+  display: inline-block;
+  position: relative;
+  user-select: none;
+}
+
+/* highlight when node selected */
+.tiptap-image-wrapper.selected .image-box {
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.25);
+  border-radius: 6px;
+}
+
+/* container controlling width (percentage applies to container) */
+.image-box {
+  background: #f8fafc;
+  border-radius: 6px;
+  overflow: hidden;
+  display: block;
+}
+
+/* controls overlay: small slider and +/- */
+.image-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 6px;
+  font-size: 12px;
+}
+
+.width-controls {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.control-btn {
+  padding: 4px 8px;
+  border-radius: 4px;
+  border: 1px solid #e5e7eb;
+  background: white;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.width-slider {
+  width: 140px;
+  appearance: none;
+  background: transparent;
+}
+
+.width-percent {
+  min-width: 36px;
+  text-align: right;
+}
+
+/* small responsive behavior */
+@media (max-width: 640px) {
+  .width-slider {
+    width: 90px;
+  }
+}
